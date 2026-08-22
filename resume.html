@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Dineshkumar Patel — Interactive Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Jost', 'Inter', sans-serif;
+      background-color: #f7f7f8;
+      color: #111111;
+      letter-spacing: 0.015em;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Ambient Grain Effect */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* Skill Indicator Dots */
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot-filled {
+      background-color: #111111;
+    }
+
+    .dot-empty {
+      border: 1px solid #b5b5b5;
+      background-color: transparent;
+    }
+
+    /* Section Headers */
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #111111;
+      margin-bottom: 0.75rem;
+    }
+
+    /* CARD ARCHITECTURE */
+    .reference-card {
+      background: #ffffff;
+      border-radius: 28px;
+      padding-top: 1.5rem;
+      padding-left: 0;
+      padding-right: 0;
+      padding-bottom: 0;
+      box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.07), 0 3px 10px rgba(0, 0, 0, 0.03);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      overflow: hidden;
+    }
+
+    .reference-card:hover {
+      transform: translateY(-10px) rotateX(4deg) rotateY(-2deg);
+      box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.14), 0 8px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* CARD HEADER PADDING & TEXT STYLING */
+    .card-header-content {
+      padding: 0 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-title-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #111111;
+      letter-spacing: -0.01em;
+    }
+
+    /* HD MEDIA CONTAINER & CRISP IMAGE RENDERING */
+    .media-viewport {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #fbfbfb;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-top: 1.25rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      overflow: hidden;
+    }
+
+    .media-viewport img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      image-rendering: -webkit-optimize-contrast;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+      transition: transform 0.5s ease;
+    }
+
+    .reference-card:hover .media-viewport img {
+      transform: scale(1.03) translateZ(0);
+    }
+  </style>
+</head>
+
+<body class="relative pb-24">
+
+  <!-- Ambient Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-6 pt-12 pb-8">
+
+    <!-- TOP HALF: EDITORIAL RESUME -->
+    <div class="grid grid-cols-12 gap-8 lg:gap-12 items-start mb-16">
+
+      <!-- COLUMN 1: PORTRAIT & BIO -->
+      <div class="col-span-12 lg:col-span-4 pr-0 lg:pr-4">
+        <div class="w-44 h-52 rounded-2xl overflow-hidden mb-6 shadow-sm bg-gray-200">
+          <img src="img/profile pic.jpeg" alt="Harsh Dineshkumar Patel" class="w-full h-full object-cover" />
+        </div>
+
+        <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-4">
+          Hello<br /><span class="font-medium">I’m Harsh.</span>
+        </h1>
+
+        <!-- Enlarged body text -->
+        <div class="space-y-3 text-[14px] text-[#555555] leading-relaxed font-light max-w-sm">
+          <p>
+            I’m a Computer Science graduate and Principal Blockchain Developer focused on building high-performance
+            blockchain systems, scalable backend architectures, and intelligent software solutions. </p>
+          <p>
+            I specialize in C++ blockchain development, decentralized systems, secure backend engineering, AI-powered
+            applications, and automated data pipelines—turning complex technical challenges into reliable,
+            production-ready solutions.
+          </p>
+          <p>
+            My goal is simple: build technology that is fast, secure, scalable, and built to solve real-world problems.
+          </p>
+        </div>
+
+        <!-- Enlarged footer contact info with clickable mailto link -->
+        <div class="mt-8 pt-4 border-t border-gray-400 text-[13px] text-[#555555] space-y-1 font-light">
+          <p>
+            <strong class="font-medium text-black">Email:</strong>
+            <a href="mailto:imharshpatel2002@gmail.com?subject=Hello%20Harsh"
+              class="hover:underline text-black font-normal">imharshpatel2002@gmail.com</a>
+          </p>
+          <p><strong class="font-medium text-black">Phone:</strong> 306-999-5417</p>
+          <p><strong class="font-medium text-black">Links:</strong> github.com/HarshDPatel02 </p>
+          <p style="margin-left: 10%;">linkedin.com/in/harsh-patel-d</p>
+        </div>
+      </div>
+
+      <!-- COLUMN 2: EDUCATION, EXPERIENCES, CERTIFICATES -->
+      <div class="col-span-12 md:col-span-6 lg:col-span-5 space-y-8">
+
+        <!-- Education -->
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div class="flex justify-between items-start text-[14px]">
+            <div>
+              <p class="font-medium text-black">University of Regina</p>
+              <p class="text-[#666666] font-light text-[13px]">Bachelor of Science in Computer Science</p>
+            </div>
+            <span class="text-[#777777] font-light text-[13px]">2022 - 2026</span>
+          </div>
+        </section>
+
+        <!-- Experiences -->
+        <section class="space-y-4">
+          <h2 class="section-title">Experiences</h2>
+
+          <div class="text-[14px]">
+            <div class="flex justify-between items-start">
+              <p class="font-medium text-black">The Equity Builder</p>
+              <span class="text-[#777777] font-light text-[13px]">Jan 2026 - Present</span>
+            </div>
+            <p class="text-[#666666] font-light text-[13px] mb-1">Principal Blockchain Developer</p>
+            <p class="text-[#666666] font-light leading-snug text-[13px]">
+              Architected core decentralized infrastructure. Built proprietary C++ blockchain ledger with custom MariaDB
+              to immutable block SHA-256 serialization, Node.js/Python Web3 backend APIs, and end-to-end full-stack
+              asset tokenization pipelines.
+            </p>
+          </div>
+
+          <div class="text-[14px]">
+            <div class="flex justify-between items-start">
+              <p class="font-medium text-black">Outlier</p>
+              <span class="text-[#777777] font-light text-[13px]">Jan 2026 - Present</span>
+            </div>
+            <p class="text-[#666666] font-light text-[13px] mb-1">Python Programming Contributor</p>
+            <p class="text-[#666666] font-light leading-snug text-[13px]">
+              Implementing logic-based Python solutions, reviewing code quality, and handling structured micro-tasks
+              involving data reasoning to enhance AI alignment.
+            </p>
+          </div>
+
+        </section>
+
+        <!-- Certificates & Badges -->
+        <section>
+          <h2 class="section-title">Certificates & Badges</h2>
+          <div class="space-y-1.5 text-[14px]">
+            <div class="flex justify-between text-black">
+              <span class="font-normal">Explore Relational Data Concepts — Microsoft Learn</span>
+              <span class="text-[#777777] font-light text-[13px]">2026</span>
+            </div>
+            <div class="flex justify-between text-black">
+              <span class="font-normal">Azure Data Core Data Concepts — Microsoft</span>
+              <span class="text-[#777777] font-light text-[13px]">2026</span>
+            </div>
+            <div class="flex justify-between text-black">
+              <span class="font-normal">Explore Core Data Concepts — Microsoft Learn</span>
+              <span class="text-[#777777] font-light text-[13px]">2026</span>
+            </div>
+            <div class="flex justify-between text-black">
+              <span class="font-normal">CS50P Python — Harvard</span>
+              <span class="text-[#777777] font-light text-[13px]">2026</span>
+            </div>
+            <div class="flex justify-between text-black">
+              <span class="font-normal">Java Foundation — Oracle</span>
+              <span class="text-[#777777] font-light text-[13px]">2025</span>
+            </div>
+            <div class="flex justify-between text-black">
+              <span class="font-normal">C++ Certificate — ABC Education</span>
+              <span class="text-[#777777] font-light text-[13px]">2019</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- COLUMN 3: LANGUAGES, SOFTWARES & BLOCKCHAIN STACK, ANALOGUE -->
+      <div class="col-span-12 md:col-span-6 lg:col-span-3 space-y-8">
+
+        <!-- Languages -->
+        <section>
+          <h2 class="section-title">Languages</h2>
+          <div class="space-y-2 text-[14px]">
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">English</span>
+              <div class="flex items-center gap-2">
+                <span class="text-[#777777] text-[12px]">Fluent</span>
+                <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                    class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                    class="dot dot-filled"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">Gujarati</span>
+              <div class="flex items-center gap-2">
+                <span class="text-[#777777] text-[12px]">Native</span>
+                <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                    class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                    class="dot dot-filled"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">French</span>
+              <div class="flex items-center gap-2">
+                <span class="text-[#777777] text-[12px]">B1</span>
+                <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                    class="dot dot-empty"></span><span class="dot dot-empty"></span><span class="dot dot-empty"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Softwares, Tools & Blockchain Stack -->
+        <section>
+          <h2 class="section-title">Softwares & Tools</h2>
+          <div class="space-y-2 text-[14px]">
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">C++ (Ledgers & Crypto)</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-filled"></span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">Python (Jupyter / CLI)</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-filled"></span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">Node.js & Web3 APIs</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-empty"></span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">Git, GitHub & CLI</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-filled"></span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">MySQL / MariaDB</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-empty"></span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-black font-normal">Arduino & MATLAB</span>
+              <div class="flex gap-1"><span class="dot dot-filled"></span><span class="dot dot-filled"></span><span
+                  class="dot dot-filled"></span><span class="dot dot-filled"></span><span class="dot dot-empty"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Analogue -->
+        <section>
+          <h2 class="section-title">Analogue</h2>
+          <ul class="space-y-1.5 text-[13px] text-[#333333] font-normal">
+            <li>Custom Ledgers & Web3</li>
+            <li>SHA-256 Cryptography</li>
+            <li>RESTful API Architecture</li>
+            <li>AI & Minimax Game Trees</li>
+          </ul>
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM HALF: 4-AND-3 CENTERED GRID -->
+    <div class="pt-8 border-t border-gray-400">
+
+      <!-- FIRST ROW: 4 CARDS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+        
+        <!-- CARD 01: ABOUT ME -->
+        <div onclick="window.location.href='about_me.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">About Me</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/about me.jpeg" alt="About Me Block Card" />
+          </div>
+        </div>
+
+        <!-- CARD 02: JOB -->
+        <div onclick="window.location.href='job.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Job</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/job.jpeg" alt="Job Block Card" />
+          </div>
+        </div>
+
+        <!-- CARD 03: PROJECTS -->
+        <div onclick="window.location.href='project.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Projects</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/project.jpeg" alt="Project Block Card" />
+          </div>
+        </div>
+
+        <!-- CARD 04: SKILLS -->
+        <div onclick="window.location.href='skills.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Skills</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/skills.jpeg" alt="Skills Block Card" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SECOND ROW: 3 CARDS CENTERED -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+        <!-- CARD 05: CERTIFICATIONS -->
+        <div onclick="window.location.href='certification.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Certifications</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/certifications.jpeg" alt="Certifications Block Card" />
+          </div>
+        </div>
+
+        <!-- CARD 06: EDUCATION -->
+        <div onclick="window.location.href='education.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Education</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/edcuation.jpeg" alt="Education Block Card" />
+          </div>
+        </div>
+
+        <!-- CARD 07: CONTACT -->
+        <div onclick="window.location.href='contact.html'" class="reference-card">
+          <div class="card-header-content">
+            <span class="card-title-text">Contact</span>
+          </div>
+          <div class="media-viewport">
+            <img src="img/contact.jpeg" alt="Contact Block Card" />
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FLOATING CTA WITH AUTO-COMPOSE EMAIL -->
+  <div
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 bg-black/90 text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-6 border border-gray-800">
+    <div class="flex items-center gap-3">
+      <div class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
+      <span class="text-xs font-light text-gray-200">Harsh is available for hire</span>
+    </div>
+    <a href="mailto:imharshpatel2002@gmail.com?subject=Inquiry%20Regarding%20Your%20Availability&body=Hi%20Harsh,%0D%0A%0D%0AI%20came%20across%20your%20resume%20and%20would%20like%20to%20discuss%20an%20opportunity%20with%20you.%0D%0A%0D%0ABest%20regards,"
+      class="bg-white text-black px-4 py-1.5 rounded-full text-xs font-medium hover:bg-gray-200 transition-colors">
+      Hire Harsh
+    </a>
+  </div>
+
+</body>
+
+</html>

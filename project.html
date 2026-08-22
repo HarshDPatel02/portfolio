@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Harsh Dineshkumar Patel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Jost', 'Inter', sans-serif;
+      background-color: #f7f7f8;
+      color: #111111;
+      letter-spacing: 0.015em;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Ambient Grain Effect */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .page-content {
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Video Container Styling (No Black Box, Slight Edge Curve) */
+    .video-container {
+      width: 100%;
+      height: 220px;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 1.5rem;
+      background: transparent;
+    }
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Last Video Container (Sharp Rectangle Shape) */
+    .video-container-rect {
+      width: 100%;
+      height: 260px;
+      border-radius: 0.25rem;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 1.5rem;
+      background: transparent;
+    }
+    .video-container-rect video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Command dock custom scrolling */
+    .command-dock-scroll::-webkit-scrollbar {
+      height: 3px;
+    }
+    .command-dock-scroll::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="relative pb-40">
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-6xl mx-auto px-6 pt-12 pb-16 page-content">
+    
+    <!-- HEADER & INTRO -->
+    <header class="mb-12 pt-4">
+      <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-3">
+        Featured Projects.<br/>
+      </h1>
+      <p class="text-sm text-[#555555] font-light leading-relaxed max-w-xl">
+        Explore a curated collection of software engineering projects, full-stack web applications, and interactive systems built with modern technologies.
+      </p>
+    </header>
+
+    <!-- PROJECTS GRID (2-Column Layout) -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+      <!-- PROJECT 1: Python Command-Line Programs -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/python.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Python Programs | Harvard CS50P</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Feb 2026 – Present</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-3">Harvard University (CS50P)</p>
+          
+          <p class="text-xs text-[#555555] font-light leading-relaxed mb-4">
+            Completed Week 0 of CS50's Introduction to Programming with Python offered by Harvard University. Developed multiple Python command-line applications focusing on function design, modular programming, string manipulation, and clean code practices.
+          </p>
+
+          <div class="space-y-1 mb-4 text-xs text-[#555555] font-light">
+            <p class="font-medium text-black mb-1">Implemented Projects Include:</p>
+            <p>• Indoor Voice Converter & Playback Speed Tool</p>
+            <p>• Emoji Converter & Einstein Calculator (E = mc²)</p>
+            <p>• Tip Calculator</p>
+          </div>
+
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> Python (Programming Language), Git, +4 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/python-roadmap/tree/main/harvardcs50/problems/week0" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 2: FarmaZONE -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/framzone.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">FarmaZONE – Smart Farming</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Mar 2025 – Mar 2025</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-3">Team: Harsh (You), Maurya, Charmi, Samarth</p>
+          
+          <p class="text-xs text-[#555555] font-light leading-relaxed mb-4">
+            FarmaZONE is an advanced web platform empowering farmers with data-driven insights. It features soil, temperature, and weather detection algorithms optimized for cold climates (such as Canadian winters), recommending the highest-value cold-hardy crops to maximize yield.
+          </p>
+
+          <p class="text-xs text-[#666666] font-light mb-2"><strong class="font-medium text-black">Tech Stack:</strong> HTML, CSS, JavaScript, Python, Flask</p>
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> HTML5, Cascading Style Sheets (CSS), +4 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/Farmzone" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 3: Housemate -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/housemate.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Housemate</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Sep 2024 – Present</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-3">Tools: [Mockup, JavaScript, HTML, Java, PLSQL]</p>
+          
+          <ul class="space-y-2 mb-4 text-xs text-[#555555] font-light">
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>A platform designed to simplify the roommate-finding process based on user preferences and locations.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>Integrated real-time chat functionality to facilitate seamless communication between potential roommates.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="inline-flex items-center gap-2 bg-gray-100 text-gray-700 px-4 py-2 rounded-full text-xs font-medium">
+            Active Development
+          </span>
+        </div>
+      </div>
+
+      <!-- PROJECT 4: Assignment-workflow -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/assignment.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Assignment-workflow</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Jul 2023 – Aug 2023</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-3">Tools: [HTML, CSS, JAVASCRIPT, JSON, AJAX, PHP]</p>
+          
+          <ul class="space-y-2 mb-4 text-xs text-[#555555] font-light">
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>A platform where teachers can create assignments and check them, whereas students can upload assignments and review past submissions.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>Interactive database integration allowing user account creation, assignment management, and secure deletions.</span>
+            </li>
+          </ul>
+
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> Full-Stack Development, HTML5, +10 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/Assignment-workflow" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 5: Askify -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/Askify.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Askify</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Jun 2023 – Jul 2023</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-1">Associated with University of Regina</p>
+          <p class="text-xs font-medium text-[#666666] mb-3">Tools: [HTML, CSS, JAVASCRIPT, JSON, AJAX, PHP]</p>
+          
+          <ul class="space-y-2 mb-4 text-xs text-[#555555] font-light">
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>A Q&A platform allowing users to create accounts, ask questions, interact with content, and view ranked discussions.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>Implemented a custom ranking algorithm to display the most relevant and highly rated questions first.</span>
+            </li>
+          </ul>
+
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> Full-Stack Development, HTML5, +10 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/Askify" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 6: Go-Game -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between">
+        <div>
+          <div class="video-container">
+            <video autoplay muted loop playsinline>
+              <source src="video/go_game.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Go-Game (Stone Trap)</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Jan 2023 – Apr 2023</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-1">Associated with University of Regina</p>
+          <p class="text-xs font-medium text-[#666666] mb-3">Tools: [C++, AI Algorithms, Minimax Strategy]</p>
+          
+          <p class="text-xs text-[#555555] font-light leading-relaxed mb-3">
+            "Go Game: Stone Trap" is an enthralling strategy game where players engage in a tactical showdown against an AI adversary on a customizable board. Set your board size and strategically place stones to outmaneuver the AI.
+          </p>
+
+          <ul class="space-y-2 mb-4 text-xs text-[#555555] font-light">
+            <li class="flex items-start gap-2">
+              <span class="text-black font-bold">•</span>
+              <span>Designed an AI opponent with adaptive difficulty levels and Minimax algorithm strategy for an engaging user experience.</span>
+            </li>
+          </ul>
+
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> C++, Artificial Intelligence (AI), +6 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/GO---Game" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- PROJECT 7: Canvas Creation (Rectangle Shape) -->
+      <div class="bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60 flex flex-col justify-between lg:col-span-2">
+        <div>
+          <div class="video-container-rect">
+            <video autoplay muted loop playsinline>
+              <source src="video/Creation.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h2 class="text-xl font-semibold text-black">Canvas Creation</h2>
+            <span class="text-xs font-light text-[#777777] bg-gray-100 px-3 py-1 rounded-full w-fit">Apr 2021 – Jul 2021</span>
+          </div>
+          <p class="text-xs font-medium text-[#444444] mb-3">Tools: [HTML, CSS, Javascript]</p>
+          
+          <p class="text-xs text-[#555555] font-light leading-relaxed mb-3">
+            Developed a website prototype where users can request custom sketches and artwork across different categories. Built to showcase visual web page design aesthetics.
+          </p>
+
+          <p class="text-xs text-[#666666] font-light mb-4"><strong class="font-medium text-black">Skills:</strong> Web Development, Front-End Development, +4 skills</p>
+        </div>
+
+        <div>
+          <a href="https://github.com/HarshDPatel02/CANVAS-CREATION-" target="_blank" class="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full text-xs font-medium hover:bg-gray-800 transition-colors">
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FLOATING COMMAND DOCK -->
+  <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 bg-black/95 text-white px-5 py-3 rounded-full shadow-2xl flex flex-col sm:flex-row items-center gap-4 border border-gray-800 backdrop-blur-md max-w-3xl w-[95%]">
+    
+    <div class="command-dock-scroll flex items-center gap-1.5 overflow-x-auto w-full sm:w-auto py-1 max-w-full text-xs font-medium whitespace-nowrap">
+      <a href="resume.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Main</a>
+      <span class="text-gray-600">/</span>
+      <a href="about_me.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">About</a>
+      <span class="text-gray-600">/</span>
+      <a href="job.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Experience</a>
+      <span class="text-gray-600">/</span>
+      <a href="projects.html" class="px-2.5 py-1 rounded-full bg-white/20 text-white font-semibold">Projects</a>
+      <span class="text-gray-600">/</span>
+      <a href="skills.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Skills</a>
+      <span class="text-gray-600">/</span>
+      <a href="education.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Education</a>
+      <span class="text-gray-600">/</span>
+      <a href="certification.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Certificates</a>
+      <span class="text-gray-600">/</span>
+      <a href="contact.html" class="px-2.5 py-1 rounded-full hover:bg-white/10 text-gray-300 hover:text-white transition-colors">Contact</a>
+    </div>
+
+    <div class="hidden sm:block w-[1px] h-4 bg-gray-700 flex-shrink-0"></div>
+
+    <a href="mailto:imharshpatel2002@gmail.com?subject=Inquiry%20Regarding%20Your%20Availability" class="bg-white text-black px-4 py-1.5 rounded-full text-xs font-medium hover:bg-gray-200 transition-colors flex items-center gap-2 flex-shrink-0 w-full sm:w-auto justify-center">
+      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+      Hire Harsh
+    </a>
+
+  </div>
+
+</body>
+</html>
