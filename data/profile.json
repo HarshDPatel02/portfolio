@@ -337,27 +337,27 @@
   ],
   "projects": [
     {
-      "title": "Lifeline – Emergency Rapid-Response Network",
-      "period": "2026",
-      "subtitle": "Live Web Platform · Donor & Hospital Portals",
-      "metaLine": "",
-      "video": "",
-      "fullWidth": false,
-      "rectVideo": false,
-      "description": "Emergency rapid-response network delivering instant localized blood and plasma alerts directly to matching donors, paired with a donor portal for registration and digital pre-screening and a hospital/blood bank staff portal for acute emergency broadcasts and live response tracking.",
-      "highlightsTitle": "Why Choose Lifeline Over Traditional Models:",
-      "highlights": [
-        "Zero Latency: Bypasses conventional centralized appointment and scheduling delays through immediate proximity-based notifications.",
-        "Secure Pre-Screening: Built-in digital clearance checklist verifying health requirements before travel.",
-        "Precision Matching: Instantly identifies optimal local donors to streamline emergency response when every second counts."
-      ],
-      "bullets": [],
-      "techStackLabel": "",
-      "skills": "Full-Stack Web Development, Real-Time Alerts, Role-Based Portals",
-      "githubUrl": "https://github.com/shxxbhamz/LifeLine",
-      "liveUrl": "https://lifeline-85fz.onrender.com/",
-      "statusText": ""
-    },
+  "title": "Lifeline – Emergency Rapid-Response Network",
+  "period": "2026",
+  "subtitle": "Live Web Platform · Donor & Hospital Portals",
+  "metaLine": "",
+  "video": "video/lifeline.mp4",
+  "fullWidth": false,
+  "rectVideo": false,
+  "description": "Emergency rapid-response network delivering instant localized blood and plasma alerts directly to matching donors, paired with a donor portal for registration and digital pre-screening and a hospital/blood bank staff portal for acute emergency broadcasts and live response tracking.",
+  "highlightsTitle": "Why Choose Lifeline Over Traditional Models:",
+  "highlights": [
+    "Zero Latency: Bypasses conventional centralized appointment and scheduling delays through immediate proximity-based notifications.",
+    "Secure Pre-Screening: Built-in digital clearance checklist verifying health requirements before travel.",
+    "Precision Matching: Instantly identifies optimal local donors to streamline emergency response when every second counts."
+  ],
+  "bullets": [],
+  "techStackLabel": "",
+  "skills": "Full-Stack Web Development, Real-Time Alerts, Role-Based Portals",
+  "githubUrl": "https://github.com/shxxbhamz/LifeLine",
+  "liveUrl": "https://lifeline-85fz.onrender.com/",
+  "statusText": ""
+},
     {
       "title": "Python Programs | Harvard CS50P",
       "period": "Feb 2026 – Present",
