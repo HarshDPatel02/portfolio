@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Dineshkumar Patel — Interactive Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Skill Indicator Dots */
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot-filled {
+      background-color: #111111;
+    }
+
+    .dot-empty {
+      border: 1px solid #b5b5b5;
+      background-color: transparent;
+    }
+
+    /* Section Headers */
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #111111;
+      margin-bottom: 0.75rem;
+    }
+
+    /* CARD ARCHITECTURE */
+    .reference-card {
+      background: #ffffff;
+      border-radius: 28px;
+      padding-top: 1.5rem;
+      padding-left: 0;
+      padding-right: 0;
+      padding-bottom: 0;
+      box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.07), 0 3px 10px rgba(0, 0, 0, 0.03);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      overflow: hidden;
+    }
+
+    .reference-card:hover {
+      transform: translateY(-10px) rotateX(4deg) rotateY(-2deg);
+      box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.14), 0 8px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* CARD HEADER PADDING & TEXT STYLING */
+    .card-header-content {
+      padding: 0 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-title-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #111111;
+      letter-spacing: -0.01em;
+    }
+
+    /* HD MEDIA CONTAINER & CRISP IMAGE RENDERING */
+    .media-viewport {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #fbfbfb;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-top: 1.25rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      overflow: hidden;
+    }
+
+    .media-viewport img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      image-rendering: -webkit-optimize-contrast;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+      transition: transform 0.5s ease;
+    }
+
+    .reference-card:hover .media-viewport img {
+      transform: scale(1.03) translateZ(0);
+    }
+  </style>
+</head>
+
+<body class="relative pb-24">
+
+  <!-- Ambient Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-6 pt-12 pb-8">
+
+    <!-- TOP HALF: EDITORIAL RESUME -->
+    <div class="grid grid-cols-12 gap-8 lg:gap-12 items-start mb-16">
+
+      <!-- COLUMN 1: PORTRAIT & BIO -->
+      <div class="col-span-12 lg:col-span-4 pr-0 lg:pr-4">
+        <div class="w-44 h-52 rounded-2xl overflow-hidden mb-6 shadow-sm bg-gray-200">
+          <img id="resume-profile-img" src="img/profile pic.jpeg" alt="Harsh Dineshkumar Patel" class="w-full h-full object-cover" />
+        </div>
+
+        <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-4">
+          Hello<br /><span id="resume-greeting-name" class="font-medium">I’m Harsh.</span>
+        </h1>
+
+        <div id="resume-bio" class="space-y-3 text-[14px] text-[#555555] leading-relaxed font-light max-w-sm"></div>
+
+        <div id="resume-contact-footer" class="mt-8 pt-4 border-t border-gray-400 text-[13px] text-[#555555] space-y-1 font-light"></div>
+      </div>
+
+      <!-- COLUMN 2: EDUCATION, EXPERIENCES, CERTIFICATES -->
+      <div class="col-span-12 md:col-span-6 lg:col-span-5 space-y-8">
+
+        <!-- Education -->
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div id="resume-education" class="space-y-3"></div>
+        </section>
+
+        <!-- Experiences -->
+        <section class="space-y-4">
+          <h2 class="section-title">Experiences</h2>
+          <div id="resume-experiences" class="space-y-4"></div>
+        </section>
+
+        <!-- Certificates & Badges -->
+        <section>
+          <h2 class="section-title">Certificates & Badges</h2>
+          <div id="resume-certificates" class="space-y-1.5 text-[14px]"></div>
+        </section>
+
+      </div>
+
+      <!-- COLUMN 3: LANGUAGES, SOFTWARES & BLOCKCHAIN STACK, ANALOGUE -->
+      <div class="col-span-12 md:col-span-6 lg:col-span-3 space-y-8">
+
+        <!-- Languages -->
+        <section>
+          <h2 class="section-title">Languages</h2>
+          <div id="resume-languages" class="space-y-2 text-[14px]"></div>
+        </section>
+
+        <!-- Softwares, Tools & Blockchain Stack -->
+        <section>
+          <h2 class="section-title">Softwares & Tools</h2>
+          <div id="resume-softwares" class="space-y-2 text-[14px]"></div>
+        </section>
+
+        <!-- Analogue -->
+        <section>
+          <h2 class="section-title">Analogue</h2>
+          <ul id="resume-analogue" class="space-y-1.5 text-[13px] text-[#333333] font-normal"></ul>
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM HALF: 4-AND-3 CENTERED GRID -->
+    <div class="pt-8 border-t border-gray-400">
+      <div id="resume-cards-top" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6"></div>
+      <div id="resume-cards-bottom" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto"></div>
+    </div>
+
+  </main>
+
+  <!-- FLOATING CTA WITH AUTO-COMPOSE EMAIL -->
+  <div id="resume-cta"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 bg-black/90 text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-6 border border-gray-800">
+    <div class="flex items-center gap-3">
+      <div class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
+      <span id="resume-availability-text" class="text-xs font-light text-gray-200">Harsh is available for hire</span>
+    </div>
+    <a id="resume-hire-link"
+      href="mailto:imharshpatel2002@gmail.com?subject=Inquiry%20Regarding%20Your%20Availability&body=Hi%20Harsh,%0D%0A%0D%0AI%20came%20across%20your%20resume%20and%20would%20like%20to%20discuss%20an%20opportunity%20with%20you.%0D%0A%0D%0ABest%20regards,"
+      class="bg-white text-black px-4 py-1.5 rounded-full text-xs font-medium hover:bg-gray-200 transition-colors">
+      Hire Harsh
+    </a>
+  </div>
+
+  <script src="js/render.js" defer></script>
+</body>
+
+</html>

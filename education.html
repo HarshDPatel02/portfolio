@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education — Harsh Dineshkumar Patel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .section-title {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #111111;
+      margin-bottom: 0.6rem;
+    }
+  </style>
+</head>
+<body class="relative pb-40">
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-4xl mx-auto px-6 pt-12 pb-16 page-content">
+
+    <!-- HEADER & INTRO -->
+    <header class="mb-10 pt-4">
+      <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-3">
+        Academic Background.<br/><span class="font-medium">Foundations of Learning.</span>
+      </h1>
+      <p class="text-sm text-[#555555] font-light leading-relaxed max-w-xl">
+        My formal educational credentials, academic foundation, and institutional background.
+      </p>
+    </header>
+
+    <!-- EDUCATION LIST CONTAINER (Populated from profile.json via js/render.js) -->
+    <div id="education-list" class="space-y-6"></div>
+
+  </main>
+
+  <!-- FLOATING COMMAND DOCK (Populated via js/dock.js) -->
+  <div id="command-dock" data-active="Education" data-email="imharshpatel2002@gmail.com"></div>
+
+  <script src="js/dock.js" defer></script>
+  <script src="js/render.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Harsh Dineshkumar Patel — Portfolio</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head >
+<body class="cover-page min-h-screen flex items-center justify-center relative">
+
+  <!-- Grain Texture Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- Background Ambient Artwork -->
+  <div class="artwork-container">
+    <img id="cover-artwork" src="img/background.png" alt="Portfolio Ambient Shape" class="artwork-image" />
+  </div>
+
+  <!-- MAIN COVER LANDING HERO START -->
+  <main id="landing-page" class="relative z-10 w-full max-w-5xl px-6 flex flex-col items-center justify-center min-h-screen">
+
+    <div class="hero-content relative w-full text-center flex flex-col items-center">
+
+      <!-- Title -->
+      <h1 id="cover-title" class="text-6xl sm:text-8xl md:text-[105px] font-bold tracking-[0.22em] text-white uppercase select-none drop-shadow-[0_4px_16px_rgba(0,0,0,0.35)] leading-none pl-[0.22em]">
+        PORTFOLIO
+      </h1>
+
+      <!-- Subtitle Name Placement -->
+      <div class="w-full max-w-3xl flex justify-end pr-2 sm:pr-6 mt-3">
+        <p id="cover-name" class="text-sm sm:text-base font-medium tracking-wider text-white uppercase select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.35)]">
+          Harsh Dineshkumar Patel
+        </p>
+      </div>
+
+      <!-- Action Button & Transition Loader -->
+      <div class="mt-16 flex flex-col items-center gap-4">
+        <button id="enter-btn" type="button" onclick="triggerTransition()" class="group relative inline-flex items-center gap-3 px-8 py-3.5 rounded-full border border-white/50 bg-black/20 backdrop-blur-md text-xs uppercase tracking-[0.25em] font-medium text-white shadow-lg transition-all duration-300 hover:bg-white hover:text-black hover:scale-105 hover:shadow-2xl">
+          <span id="btn-text">Explore Portfolio</span>
+          <svg id="btn-icon" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </button>
+
+        <!-- Progress Loader -->
+        <div id="loader-container" class="opacity-0 transition-opacity duration-300 flex flex-col items-center gap-2 mt-2">
+          <div class="w-48 h-[2px] bg-white/20 rounded-full overflow-hidden">
+            <div class="progress-bar-fill h-full bg-white"></div>
+          </div>
+          <span id="timer-text" class="text-[10px] tracking-[0.3em] uppercase text-white/80 font-light">Entering Workspace (3s)</span>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+  <!-- MAIN COVER LANDING HERO END -->
+
+  <!-- Background Music Element (Loops automatically) -->
+  <audio id="main-audio" loop preload="auto">
+    <source id="cover-audio-src" src="mp3/main.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/render.js" defer></script>
+  <script>
+    let targetWorkspaceUrl = "resume.html";
+
+    // Optional: allow profile.json -> landing to customize cover fields cleanly
+    window.addEventListener("DOMContentLoaded", async () => {
+      try {
+        const res = await fetch("profile.json");
+        if (!res.ok) return;
+        const data = await res.json();
+        const landing = data.landing || {};
+        const profile = data.profile || {};
+
+        if (profile.name) {
+          document.getElementById("cover-name").textContent = profile.name;
+          document.title = `${profile.name} — Portfolio`;
+        }
+        if (landing.title) {
+          document.getElementById("cover-title").textContent = landing.title;
+        }
+        if (landing.ctaText) {
+          document.getElementById("btn-text").textContent = landing.ctaText;
+        }
+        if (landing.artworkImage) {
+          document.getElementById("cover-artwork").src = landing.artworkImage;
+        }
+        if (landing.audioSrc) {
+          const audioEl = document.getElementById("main-audio");
+          document.getElementById("cover-audio-src").src = landing.audioSrc;
+          audioEl.load();
+        }
+        if (landing.targetUrl) {
+          targetWorkspaceUrl = landing.targetUrl;
+        }
+      } catch (err) {
+        console.warn("Using default landing config:", err);
+      }
+    });
+
+    const mainAudio = document.getElementById("main-audio");
+    mainAudio.volume = 0.15;
+
+    function initAudio() {
+      if (mainAudio.paused) {
+        mainAudio.play().then(() => {
+          window.removeEventListener("pointerdown", initAudio);
+        }).catch(() => {});
+      }
+    }
+
+    window.addEventListener("pointerdown", initAudio, { once: true });
+
+    function triggerTransition() {
+      const enterBtn = document.getElementById("enter-btn");
+      enterBtn.style.pointerEvents = "none";
+
+      const fadeAudio = setInterval(() => {
+        if (mainAudio.volume > 0.02) {
+          mainAudio.volume = Math.max(0, Number((mainAudio.volume - 0.02).toFixed(2)));
+        } else {
+          mainAudio.pause();
+          clearInterval(fadeAudio);
+        }
+      }, 100);
+
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (AudioContextClass) {
+        const audioCtx = new AudioContextClass();
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+
+        const transitionOsc = audioCtx.createOscillator();
+        const transitionGain = audioCtx.createGain();
+        const transitionFilter = audioCtx.createBiquadFilter();
+
+        transitionOsc.type = "triangle";
+        transitionOsc.frequency.setValueAtTime(150, audioCtx.currentTime);
+        transitionOsc.frequency.exponentialRampToValueAtTime(800, audioCtx.currentTime + 2.5);
+
+        transitionFilter.type = "lowpass";
+        transitionFilter.frequency.setValueAtTime(400, audioCtx.currentTime);
+        transitionFilter.frequency.linearRampToValueAtTime(2500, audioCtx.currentTime + 2.5);
+
+        transitionGain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+        transitionGain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 2.8);
+
+        transitionOsc.connect(transitionFilter);
+        transitionFilter.connect(transitionGain);
+        transitionGain.connect(audioCtx.destination);
+
+        transitionOsc.start();
+        transitionOsc.stop(audioCtx.currentTime + 2.8);
+      }
+
+      document.getElementById("loader-container").classList.remove("opacity-0");
+      document.body.classList.add("transitioning");
+
+      let secondsLeft = 3;
+      const timerText = document.getElementById("timer-text");
+      const countdownInterval = setInterval(() => {
+        secondsLeft--;
+        if (secondsLeft > 0) {
+          timerText.textContent = `Entering Workspace (${secondsLeft}s)`;
+        } else {
+          clearInterval(countdownInterval);
+        }
+      }, 1000);
+
+      setTimeout(() => {
+        window.location.href = targetWorkspaceUrl;
+      }, 3000);
+    }
+  </script>
+</body>
+</html>

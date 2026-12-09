@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Harsh Dineshkumar Patel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Video Container Styling (No Black Box, Slight Edge Curve) */
+    .video-container {
+      width: 100%;
+      height: 220px;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 1.5rem;
+      background: transparent;
+    }
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Last Video Container (Sharp Rectangle Shape) */
+    .video-container-rect {
+      width: 100%;
+      height: 260px;
+      border-radius: 0.25rem;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 1.5rem;
+      background: transparent;
+    }
+    .video-container-rect video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body class="relative pb-40">
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-6xl mx-auto px-6 pt-12 pb-16 page-content">
+
+    <!-- HEADER & INTRO -->
+    <header class="mb-12 pt-4">
+      <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-3">
+        Featured Projects.<br/>
+      </h1>
+      <p class="text-sm text-[#555555] font-light leading-relaxed max-w-xl">
+        Explore a curated collection of software engineering projects, full-stack web applications, and interactive systems built with modern technologies.
+      </p>
+    </header>
+
+    <!-- PROJECTS GRID (Populated from profile.json via js/render.js) -->
+    <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start"></div>
+
+  </main>
+
+  <!-- FLOATING COMMAND DOCK (Populated via js/dock.js) -->
+  <div id="command-dock" data-active="Projects" data-email="imharshpatel2002@gmail.com"></div>
+
+  <script src="js/dock.js" defer></script>
+  <script src="js/render.js" defer></script>
+</body>
+</html>

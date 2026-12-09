@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications & Badges — Harsh Dineshkumar Patel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="relative pb-40">
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER (Expanded max-w for side-by-side layout) -->
+  <main class="max-w-6xl mx-auto px-6 pt-12 pb-16 page-content">
+
+    <!-- HEADER & INTRO -->
+    <header class="mb-10 pt-4">
+      <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-3">
+        Certifications & Badges.<br/><span class="font-medium">Continuous Growth.</span>
+      </h1>
+      <p class="text-sm text-[#555555] font-light leading-relaxed max-w-xl">
+        Professional credentials, technical certifications, and validated skills earned along my journey.
+      </p>
+    </header>
+
+    <!-- SIDE-BY-SIDE GRID CONTAINER -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+      <!-- LEFT COLUMN: CERTIFICATIONS (Populated from profile.json via js/render.js) -->
+      <section>
+        <h2 class="text-xs uppercase tracking-wider text-[#777777] font-semibold mb-6 border-b border-gray-200 pb-2">Certifications</h2>
+        <div id="certifications-list" class="space-y-6"></div>
+      </section>
+
+      <!-- RIGHT COLUMN: BADGES & TROPHIES (Populated from profile.json via js/render.js) -->
+      <section>
+        <h2 class="text-xs uppercase tracking-wider text-[#777777] font-semibold mb-6 border-b border-gray-200 pb-2">Badges & Trophies</h2>
+        <div id="badges-list" class="space-y-6"></div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- FLOATING COMMAND DOCK (Populated via js/dock.js) -->
+  <div id="command-dock" data-active="Certificates" data-email="imharshpatel2002@gmail.com"></div>
+
+  <script src="js/dock.js" defer></script>
+  <script src="js/render.js" defer></script>
+</body>
+</html>

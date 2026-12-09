@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Harsh Dineshkumar Patel — Interactive Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Ambient Background Image with Light Opacity */
+    .bg-custom-wallpaper {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url("img/about me.jpeg");
+      background-size: cover;
+      background-position: center;
+      opacity: 0.04;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #111111;
+      margin-bottom: 0.75rem;
+    }
+  </style>
+</head>
+<body class="relative pb-40">
+
+  <!-- Background Wallpaper & Grain -->
+  <div id="about-wallpaper" class="bg-custom-wallpaper"></div>
+  <div class="grain-overlay"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-4xl mx-auto px-6 pt-12 pb-16 page-content">
+
+    <!-- HEADER & INTRO -->
+    <header class="mb-10 pt-4">
+      <h1 class="text-4xl lg:text-5xl font-normal text-black leading-tight mb-3">
+        Behind the Code.<br/><span class="font-medium">Get to know Harsh.</span>
+      </h1>
+      <p class="text-sm text-[#555555] font-light leading-relaxed max-w-xl">
+        A look into the mindset, technical depth, and creative outlets that shape how I design software systems.
+      </p>
+    </header>
+
+    <!-- SECTION: PROFILE PICTURE SIDE-BY-SIDE WITH HIGHLIGHT SUMMARY -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mb-12 bg-white/85 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-sm border border-gray-200/60">
+
+      <!-- Vertical Profile Picture -->
+      <div class="md:col-span-5 w-full h-[380px] rounded-2xl overflow-hidden shadow-md bg-gray-200">
+        <img id="about-profile-img" src="img/profile pic.jpeg" alt="Harsh Dineshkumar Patel" class="w-full h-full object-cover" />
+      </div>
+
+      <!-- Right Side Quick Highlights (Populated from profile.json via js/render.js) -->
+      <div class="md:col-span-7 space-y-4">
+        <span id="about-role" class="text-xs font-semibold uppercase tracking-widest text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Principal Blockchain Developer</span>
+        <h2 id="about-headline" class="text-2xl font-semibold text-black">Architecting secure systems with a creative perspective.</h2>
+
+        <!-- Company & Location on the same line (Left & Right) -->
+        <div class="flex justify-between items-center text-xs font-medium text-[#444444] border-b border-gray-200 pb-2">
+          <span id="about-company">The Equity Builder</span>
+          <span id="about-location" class="text-[#666666] font-light">Regina, SK</span>
+        </div>
+
+        <p id="about-summary" class="text-sm text-[#555555] font-light leading-relaxed">
+          I build high-performance decentralized systems, low-level ledger engines, and scalable web backend architectures. My approach bridges mathematical certainty in code with sleek, intuitive user experiences.
+        </p>
+
+        <div class="pt-2 grid grid-cols-2 gap-4 text-xs text-[#666666]">
+          <div><strong class="text-black block font-medium">Education</strong> <span id="about-education-summary">University of Regina (Sep 2022 – May 2027)</span></div>
+          <div><strong class="text-black block font-medium">Core Expertise</strong> <span id="about-core-expertise">C++, Python, Web3, MariaDB</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DETAILED NARRATIVE CONTENT (Populated from profile.json via js/render.js) -->
+    <div class="space-y-8 bg-white/90 backdrop-blur-md p-8 sm:p-12 rounded-3xl shadow-sm border border-gray-200/60">
+
+      <section>
+        <h2 class="section-title text-lg font-semibold">Engineering Philosophy & Background</h2>
+        <div id="about-philosophy"></div>
+      </section>
+
+      <section>
+        <h2 class="section-title text-lg font-semibold">Core Skills & Technical Range</h2>
+        <p class="text-sm text-[#555555] leading-relaxed font-light mb-3">
+          My technical skill set spans low-level systems programming and modern application development:
+        </p>
+        <ul id="about-technical-range" class="list-disc list-inside text-sm text-[#555555] font-light space-y-1.5 pl-2"></ul>
+      </section>
+
+      <section>
+        <h2 class="section-title text-lg font-semibold">Beyond the IDE: Hobbies & Personal Passions</h2>
+        <p class="text-sm text-[#555555] leading-relaxed font-light mb-3">
+          Writing complex code requires balance, and my personal hobbies directly influence my creative problem-solving capabilities:
+        </p>
+        <ul id="about-hobbies" class="list-disc list-inside text-sm text-[#555555] font-light space-y-2 pl-2"></ul>
+      </section>
+
+      <section>
+        <h2 class="section-title text-lg font-semibold">Let's Build Together</h2>
+        <p id="about-closing" class="text-sm text-[#555555] leading-relaxed font-light"></p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- FLOATING COMMAND DOCK (Populated via js/dock.js) -->
+  <div id="command-dock" data-active="About" data-email="imharshpatel2002@gmail.com"></div>
+
+  <script src="js/dock.js" defer></script>
+  <script src="js/render.js" defer></script>
+</body>
+</html>

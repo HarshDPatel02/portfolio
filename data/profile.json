@@ -1,0 +1,533 @@
+{
+  "landing": {
+    "title": "PORTFOLIO",
+    "ctaText": "Explore Portfolio",
+    "artworkImage": "img/background.png",
+    "audioSrc": "mp3/main.mp3",
+    "targetUrl": "resume.html"
+  },
+  "profile": {
+    "name": "Harsh Dineshkumar Patel",
+    "role": "Principal Blockchain Developer",
+    "headline": "Architecting secure systems with a creative perspective.",
+    "company": "The Equity Builder",
+    "location": "Regina, SK",
+    "email": "imharshpatel2002@gmail.com",
+    "profileImage": "img/profile pic.jpeg",
+    "wallpaperImage": "img/about me.jpeg",
+    "educationSummary": "University of Regina (Sep 2022 – May 2027)",
+    "coreExpertise": "C++, Python, Web3, MariaDB",
+    "summary": "I build high-performance decentralized systems, low-level ledger engines, and scalable web backend architectures. My approach bridges mathematical certainty in code with sleek, intuitive user experiences.",
+    "narrative": {
+      "philosophy": [
+        "I believe that exceptional software requires deep reverence for core computer science fundamentals. Rather than relying solely on superficial abstractions, I focus heavily on how memory, data structures, and algorithms operate at the lowest levels.",
+        "As a Principal Blockchain Developer at The Equity Builder, my daily work involves designing custom C++ blockchain ledger engines, establishing secure MariaDB-to-block SHA-256 data serialization, and creating automated full-stack tokenization architectures. Additionally, through my work as a Python Programming Contributor at Outlier, I fine-tune complex logic flows, review code structures, and execute structured data reasoning tasks to improve AI code generation models.",
+        "Whether I am building RESTful web APIs with Node.js or developing algorithmic game-trees, my goal is always to deliver systems that are fast, bulletproof, and meticulously documented."
+      ],
+      "technicalRange": [
+        {
+          "label": "Low-Level & Cryptography",
+          "detail": "C++, custom consensus engines, block hashing (SHA-256), memory optimization."
+        },
+        {
+          "label": "Backend & Databases",
+          "detail": "Node.js, Python, RESTful Web3 APIs, MariaDB, MySQL database design and management."
+        },
+        {
+          "label": "Tools & Infrastructure",
+          "detail": "Git, GitHub CLI workflows, Jupyter Notebooks, Arduino microcontrollers, and MATLAB."
+        }
+      ],
+      "hobbies": [
+        {
+          "label": "Fine Art & Canvas Painting",
+          "detail": "Painting provides a fantastic outlet for exploring composition, balance, color theory, and patience. It heavily influences how I approach UI/UX aesthetics and clean visual layout architectures in web design."
+        },
+        {
+          "label": "Badminton & Athletic Agility",
+          "detail": "Fast-paced racket sports keep my physical reflexes sharp, build strategic focus under pressure, and teach the importance of split-second adaptability."
+        },
+        {
+          "label": "Hardware Tinkering & Robotics",
+          "detail": "Exploring physical automation and micro-controllers like Arduino to merge physical computing with software logic."
+        }
+      ],
+      "closing": "Whether you are looking to scale decentralized infrastructure, optimize data pipelines, or bring on a dedicated engineer who cares deeply about both back-end precision and design, I am always open to meaningful discussions. Let's create something impactful."
+    }
+  },
+  "resume": {
+    "greetingName": "I’m Harsh.",
+    "availabilityText": "Harsh is available for hire",
+    "phone": "306-999-5417",
+    "github": "github.com/HarshDPatel02",
+    "linkedin": "linkedin.com/in/harsh-patel-d",
+    "bio": [
+      "I’m a Computer Science graduate and Principal Blockchain Developer focused on building high-performance blockchain systems, scalable backend architectures, and intelligent software solutions.",
+      "I specialize in C++ blockchain development, decentralized systems, secure backend engineering, AI-powered applications, and automated data pipelines—turning complex technical challenges into reliable, production-ready solutions.",
+      "My goal is simple: build technology that is fast, secure, scalable, and built to solve real-world problems."
+    ],
+    "education": [
+      {
+        "institution": "University of Regina",
+        "degree": "Bachelor of Science in Computer Science",
+        "period": "2022 - 2027"
+      }
+    ],
+    "experiences": [
+      {
+        "company": "The Equity Builder",
+        "period": "Jan 2026 - Present",
+        "role": "Principal Blockchain Developer",
+        "summary": "Architected core decentralized infrastructure. Built proprietary C++ blockchain ledger with custom MariaDB to immutable block SHA-256 serialization, Node.js/Python Web3 backend APIs, and end-to-end full-stack asset tokenization pipelines."
+      },
+      {
+        "company": "Outlier",
+        "period": "Jan 2026 - Present",
+        "role": "Python Programming Contributor",
+        "summary": "Implementing logic-based Python solutions, reviewing code quality, and handling structured micro-tasks involving data reasoning to enhance AI alignment."
+      }
+    ],
+    "certificates": [
+      {
+        "label": "Explore Relational Data Concepts — Microsoft Learn",
+        "year": "2026"
+      },
+      {
+        "label": "Azure Data Core Data Concepts — Microsoft",
+        "year": "2026"
+      },
+      {
+        "label": "Explore Core Data Concepts — Microsoft Learn",
+        "year": "2026"
+      },
+      {
+        "label": "CS50P Python — Harvard",
+        "year": "2026"
+      },
+      {
+        "label": "Java Foundation — Oracle",
+        "year": "2025"
+      },
+      {
+        "label": "C++ Certificate — ABC Education",
+        "year": "2019"
+      }
+    ],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Fluent",
+        "dots": 5
+      },
+      {
+        "name": "Gujarati",
+        "level": "Native",
+        "dots": 5
+      },
+      {
+        "name": "French",
+        "level": "B1",
+        "dots": 2
+      }
+    ],
+    "softwares": [
+      {
+        "name": "C++ (Ledgers & Crypto)",
+        "dots": 5
+      },
+      {
+        "name": "Python (Jupyter / CLI)",
+        "dots": 5
+      },
+      {
+        "name": "Node.js & Web3 APIs",
+        "dots": 4
+      },
+      {
+        "name": "Git, GitHub & CLI",
+        "dots": 5
+      },
+      {
+        "name": "MySQL / MariaDB",
+        "dots": 4
+      },
+      {
+        "name": "Arduino & MATLAB",
+        "dots": 4
+      }
+    ],
+    "analogue": [
+      "Custom Ledgers & Web3",
+      "SHA-256 Cryptography",
+      "RESTful API Architecture",
+      "AI & Minimax Game Trees"
+    ],
+    "cards": [
+      {
+        "title": "About Me",
+        "href": "about_me.html",
+        "image": "img/about me.jpeg",
+        "alt": "About Me Block Card"
+      },
+      {
+        "title": "Job",
+        "href": "job.html",
+        "image": "img/job.jpeg",
+        "alt": "Job Block Card"
+      },
+      {
+        "title": "Projects",
+        "href": "project.html",
+        "image": "img/project.jpeg",
+        "alt": "Project Block Card"
+      },
+      {
+        "title": "Skills",
+        "href": "skills.html",
+        "image": "img/skills.jpeg",
+        "alt": "Skills Block Card"
+      },
+      {
+        "title": "Certifications",
+        "href": "certification.html",
+        "image": "img/certifications.jpeg",
+        "alt": "Certifications Block Card"
+      },
+      {
+        "title": "Education",
+        "href": "education.html",
+        "image": "img/edcuation.jpeg",
+        "alt": "Education Block Card"
+      },
+      {
+        "title": "Contact",
+        "href": "contact.html",
+        "image": "img/contact.jpeg",
+        "alt": "Contact Block Card"
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "title": "Introduction to Programming Using Python",
+      "date": "Mar 2026",
+      "issuer": "Harvard University",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/2/29/Harvard_shield_wreath.svg",
+      "fallback": "HU",
+      "description": "CS50 Python Certificate & Final Project. Showcases skills developed in OOP, modular design, and testing."
+    },
+    {
+      "title": "Oracle Java Foundation",
+      "date": "Oct 2025",
+      "issuer": "Oracle",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg",
+      "fallback": "ORC",
+      "description": "Validated foundational expertise in core Java programming principles, object-oriented concepts, and software practices."
+    },
+    {
+      "title": "C (Programming Language)",
+      "date": "May 2019",
+      "issuer": "ABC COMPUTER EDUCATION",
+      "logo": "",
+      "fallback": "ABC",
+      "skills": "C (Programming Language)"
+    },
+    {
+      "title": "C++",
+      "date": "Aug 2019",
+      "issuer": "ABC COMPUTER EDUCATION",
+      "logo": "",
+      "fallback": "ABC",
+      "skills": "C++"
+    }
+  ],
+  "badges": [
+    {
+      "title": "Introduction to Microsoft Azure Data Core Data Concepts",
+      "tag": "Trophy",
+      "issuer": "Microsoft Learn",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
+      "fallback": "MS",
+      "description": "Validating foundational knowledge of core data concepts and cloud data services on Microsoft Azure."
+    },
+    {
+      "title": "Explore Fundamental Relational Data Concepts",
+      "tag": "Badge",
+      "issuer": "Microsoft Learn",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
+      "fallback": "MS",
+      "description": "Demonstrating core understanding of relational databases, structures, and data handling."
+    },
+    {
+      "title": "Explore Core Data Concepts",
+      "tag": "Badge",
+      "issuer": "Microsoft Learn",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
+      "fallback": "MS",
+      "description": "Recognizing foundational concepts of data storage, processing types, and analytics workloads."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Regina",
+      "period": "Sep 2022 – May 2027",
+      "degree": "Bachelor of Science - BS, Computer Science",
+      "activities": "Badminton and Cricket",
+      "logo": "img/logo2.png",
+      "fallback": "UofR",
+      "description": "Focused heavily on core computer science foundations including data structures, advanced algorithms, distributed system architectures, and software engineering principles.",
+      "coursework": [
+        "<strong>CS 110</strong> - Programming and Problem Solving",
+        "<strong>CS 115</strong> - Object-Oriented Design",
+        "<strong>CS 201</strong> - Introduction to Digital Systems",
+        "<strong>CS 210</strong> - Data Structures and Abstractions",
+        "<strong>CS 215</strong> - Web and Database Programming",
+        "<strong>CS 280</strong> - Risk and Reward in the Information Society",
+        "<strong>CS 340</strong> - Advanced Data Structures and Algorithms",
+        "<strong>CS 310</strong> - Discrete Computational Structures"
+      ]
+    },
+    {
+      "institution": "V.N Godhanin English School",
+      "period": "Surat, India",
+      "degree": "Higher Secondary Education — Major in Computer Science with Math",
+      "activities": "",
+      "logo": "img/logo1.jpeg",
+      "fallback": "VNG",
+      "description": "Completed foundational high school education with a rigorous focus on computer science, advanced mathematics, analytical reasoning, and core science disciplines.",
+      "coursework": []
+    }
+  ],
+  "jobs": [
+    {
+      "badge": "Current Position",
+      "role": "Principal Blockchain Developer",
+      "company": "The Equity Builder",
+      "location": "Regina, SK",
+      "focus": "Systems Architecture & Web3",
+      "overview": "As the Principal Blockchain Developer at The Equity Builder, I spearhead the architectural design and low-level engineering of secure, immutable ledger structures. My responsibilities span custom consensus engine development, cryptographic block serialization, and integrating relational databases with distributed network logic to scale full-stack asset tokenization pipelines.",
+      "responsibilitiesIntro": "Working at the core infrastructure level requires absolute precision, high throughput, and strict adherence to security protocols. My key technical contributions include:",
+      "responsibilities": [
+        {
+          "title": "Custom C++ Consensus Engines",
+          "detail": "Designing and implementing robust consensus mechanisms from scratch to handle decentralized validation efficiently without bloated middleware overhead."
+        },
+        {
+          "title": "MariaDB to SHA-256 Data Serialization",
+          "detail": "Bridging relational database structures with cryptographic block hashing pipelines to ensure tamper-proof record keeping and fast transactional indexing."
+        },
+        {
+          "title": "Asset Tokenization Pipelines",
+          "detail": "Architecting secure full-stack backend processes that convert physical or financial assets into verifiable digital tokens on proprietary ledgers."
+        },
+        {
+          "title": "System Performance & Memory Optimization",
+          "detail": "Profiling low-level code execution loops to minimize latency and optimize RAM allocation across distributed node environments."
+        }
+      ],
+      "impact": "Under my technical direction, the platform emphasizes structural integrity and long-term scalability. By avoiding fragile abstractions and relying heavily on core computer science principles, I ensure that the code base remains resilient under heavy load, fully audited, and easy for expanding engineering teams to build upon.",
+      "techStack": [
+        "C++",
+        "MariaDB / MySQL",
+        "SHA-256 Cryptography",
+        "Node.js / Web3",
+        "Git / Version Control"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Python Programs | Harvard CS50P",
+      "period": "Feb 2026 – Present",
+      "subtitle": "Harvard University (CS50P)",
+      "video": "video/python.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "Completed Week 0 of CS50's Introduction to Programming with Python offered by Harvard University. Developed multiple Python command-line applications focusing on function design, modular programming, string manipulation, and clean code practices.",
+      "highlightsTitle": "Implemented Projects Include:",
+      "highlights": [
+        "Indoor Voice Converter & Playback Speed Tool",
+        "Emoji Converter & Einstein Calculator (E = mc²)",
+        "Tip Calculator"
+      ],
+      "bullets": [],
+      "techStackLabel": "",
+      "skills": "Python (Programming Language), Git, +4 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/python-roadmap/tree/main/harvardcs50/problems/week0",
+      "statusText": ""
+    },
+    {
+      "title": "FarmaZONE – Smart Farming",
+      "period": "Mar 2025 – Mar 2025",
+      "subtitle": "Team: Harsh (You), Maurya, Charmi, Samarth",
+      "video": "video/framzone.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "FarmaZONE is an advanced web platform empowering farmers with data-driven insights. It features soil, temperature, and weather detection algorithms optimized for cold climates (such as Canadian winters), recommending the highest-value cold-hardy crops to maximize yield.",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [],
+      "techStackLabel": "HTML, CSS, JavaScript, Python, Flask",
+      "skills": "HTML5, Cascading Style Sheets (CSS), +4 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/Farmzone",
+      "statusText": ""
+    },
+    {
+      "title": "Housemate",
+      "period": "Sep 2024 – Present",
+      "subtitle": "Tools: [Mockup, JavaScript, HTML, Java, PLSQL]",
+      "video": "video/housemate.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [
+        "A platform designed to simplify the roommate-finding process based on user preferences and locations.",
+        "Integrated real-time chat functionality to facilitate seamless communication between potential roommates."
+      ],
+      "techStackLabel": "",
+      "skills": "",
+      "githubUrl": "",
+      "statusText": "Active Development"
+    },
+    {
+      "title": "Assignment-workflow",
+      "period": "Jul 2023 – Aug 2023",
+      "subtitle": "Tools: [HTML, CSS, JAVASCRIPT, JSON, AJAX, PHP]",
+      "video": "video/assignment.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [
+        "A platform where teachers can create assignments and check them, whereas students can upload assignments and review past submissions.",
+        "Interactive database integration allowing user account creation, assignment management, and secure deletions."
+      ],
+      "techStackLabel": "",
+      "skills": "Full-Stack Development, HTML5, +10 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/Assignment-workflow",
+      "statusText": ""
+    },
+    {
+      "title": "Askify",
+      "period": "Jun 2023 – Jul 2023",
+      "subtitle": "Associated with University of Regina",
+      "metaLine": "Tools: [HTML, CSS, JAVASCRIPT, JSON, AJAX, PHP]",
+      "video": "video/Askify.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [
+        "A Q&A platform allowing users to create accounts, ask questions, interact with content, and view ranked discussions.",
+        "Implemented a custom ranking algorithm to display the most relevant and highly rated questions first."
+      ],
+      "techStackLabel": "",
+      "skills": "Full-Stack Development, HTML5, +10 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/Askify",
+      "statusText": ""
+    },
+    {
+      "title": "Go-Game (Stone Trap)",
+      "period": "Jan 2023 – Apr 2023",
+      "subtitle": "Associated with University of Regina",
+      "metaLine": "Tools: [C++, AI Algorithms, Minimax Strategy]",
+      "video": "video/go_game.mp4",
+      "fullWidth": false,
+      "rectVideo": false,
+      "description": "\"Go Game: Stone Trap\" is an enthralling strategy game where players engage in a tactical showdown against an AI adversary on a customizable board. Set your board size and strategically place stones to outmaneuver the AI.",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [
+        "Designed an AI opponent with adaptive difficulty levels and Minimax algorithm strategy for an engaging user experience."
+      ],
+      "techStackLabel": "",
+      "skills": "C++, Artificial Intelligence (AI), +6 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/GO---Game",
+      "statusText": ""
+    },
+    {
+      "title": "Canvas Creation",
+      "period": "Apr 2021 – Jul 2021",
+      "subtitle": "Tools: [HTML, CSS, Javascript]",
+      "video": "video/Creation.mp4",
+      "fullWidth": true,
+      "rectVideo": true,
+      "description": "Developed a website prototype where users can request custom sketches and artwork across different categories. Built to showcase visual web page design aesthetics.",
+      "highlightsTitle": "",
+      "highlights": [],
+      "bullets": [],
+      "techStackLabel": "",
+      "skills": "Web Development, Front-End Development, +4 skills",
+      "githubUrl": "https://github.com/HarshDPatel02/CANVAS-CREATION-",
+      "statusText": ""
+    }
+  ],
+  "skills": {
+    "groups": [
+      {
+        "title": "Programming Languages",
+        "items": [
+          "C++",
+          "C",
+          "Python",
+          "Java",
+          "JavaScript",
+          "SQL",
+          "PHP"
+        ]
+      },
+      {
+        "title": "Web Development",
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Tailwind CSS",
+          "React",
+          "Node.js",
+          "AJAX"
+        ]
+      },
+      {
+        "title": "Databases & Backend",
+        "items": [
+          "MySQL",
+          "MariaDB",
+          "SQL",
+          "PDO",
+          "REST APIs"
+        ]
+      },
+      {
+        "title": "Blockchain & Systems",
+        "items": [
+          "Blockchain Architecture",
+          "C++ Systems Programming",
+          "SHA-256",
+          "Cryptography",
+          "Consensus Systems",
+          "Web3"
+        ]
+      }
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "Visual Studio",
+      "Microsoft Office"
+    ],
+    "strengths": [
+      "Problem Solving & Algorithmic Thinking",
+      "System Architecture & Backend Development",
+      "Database Design & Data Management",
+      "Debugging & Performance Optimization",
+      "Teamwork & Technical Communication",
+      "Working Under High-Pressure Environments"
+    ]
+  }
+}
