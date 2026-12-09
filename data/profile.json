@@ -488,7 +488,7 @@
       "statusText": ""
     }
   ],
-  "skills": {
+ "skills": {
     "groups": [
       {
         "title": "Programming Languages",
@@ -519,6 +519,7 @@
         "items": [
           "MySQL",
           "MariaDB",
+          "Neon",
           "PDO",
           "REST APIs"
         ]
@@ -533,11 +534,21 @@
           "Consensus Systems",
           "Web3"
         ]
+      },
+      {
+        "title": "Cloud & Deployment",
+        "items": [
+          "AWS",
+          "Render",
+          "Vercel"
+        ]
       }
     ],
     "tools": [
       "Git",
       "GitHub",
+      "Render",
+      "Vercel",
       "Visual Studio Code",
       "Visual Studio",
       "Microsoft Office"
